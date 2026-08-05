@@ -24,9 +24,9 @@ export default function Home() {
       <Hero />
 
       {/* About Section */}
-      <section id="about" className="py-32 bg-[var(--color-background)] border-t border-[var(--color-forest)]/10">
+      <section id="about" className="py-16 md:py-32 bg-[var(--color-background)] border-t border-[var(--color-forest)]/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row items-center gap-24">
+          <div className="flex flex-col md:flex-row items-center gap-12 md:gap-24">
             <div className="w-full md:w-1/2 relative h-[600px] overflow-hidden group rounded-[2rem]">
                <div className="absolute inset-0 bg-[var(--color-beige)] flex items-center justify-center transition-transform duration-700 group-hover:scale-105 p-12">
                   <Image src="/images/about-spice.png" alt="Ruhi Farms Heritage" fill className="object-contain drop-shadow-2xl" />
@@ -51,7 +51,7 @@ export default function Home() {
       </section>
 
       {/* Featured Products */}
-      <section id="featured" className="py-32 bg-[var(--color-beige)]">
+      <section id="featured" className="py-16 md:py-32 bg-[var(--color-beige)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <div>
@@ -91,7 +91,7 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-32 bg-[var(--color-forest)] text-[var(--color-background)] relative overflow-hidden">
+      <section className="py-16 md:py-32 bg-[var(--color-forest)] text-[var(--color-background)] relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-24">
              <h2 className="text-xs font-bold text-[var(--color-olive)] uppercase tracking-[0.2em] mb-4">The Standard</h2>
@@ -119,7 +119,7 @@ export default function Home() {
 
 
       {/* Testimonials */}
-      <section className="py-32 bg-[var(--color-background)] border-b border-[var(--color-forest)]/10">
+      <section className="py-16 md:py-32 bg-[var(--color-background)] border-b border-[var(--color-forest)]/10">
          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-xs font-bold text-[var(--color-olive)] text-center uppercase tracking-[0.2em] mb-4">Testimonials</h2>
             <h2 className="text-4xl font-black text-center text-[var(--color-forest)] mb-20 tracking-tighter">CLIENT EXPERIENCES</h2>
@@ -157,7 +157,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section className="py-32 bg-[var(--color-beige)]">
+      <section className="py-16 md:py-32 bg-[var(--color-beige)]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-xs font-bold text-[var(--color-olive)] text-center uppercase tracking-[0.2em] mb-4">Information</h2>
           <h2 className="text-4xl font-black text-center text-[var(--color-forest)] mb-20 tracking-tighter">COMMON INQUIRIES</h2>

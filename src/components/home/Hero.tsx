@@ -10,10 +10,10 @@ export default function Hero() {
       
       <div className="absolute inset-0 z-0 opacity-20 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[var(--color-olive)] via-[var(--color-background)] to-[var(--color-background)] pointer-events-none"></div>
 
-      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-start items-center justify-between gap-12">
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-start items-center justify-between gap-8 lg:gap-12">
         
         {/* Text Content */}
-        <div className="flex-1 text-left">
+        <div className="flex-1 text-left mt-8 lg:mt-0">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -26,7 +26,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="text-6xl md:text-8xl font-black text-[var(--color-forest)] tracking-tighter mb-6 leading-[0.9]"
+            className="text-5xl sm:text-6xl md:text-8xl font-black text-[var(--color-forest)] tracking-tighter mb-6 leading-[0.9]"
           >
             NATURE'S <br/> FINEST.
           </motion.h1>

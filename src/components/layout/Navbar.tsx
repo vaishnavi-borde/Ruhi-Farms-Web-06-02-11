@@ -28,7 +28,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-24">
           <div className="flex items-center">
             <Link href="/" className="flex items-center gap-2 group">
-              <Image src="/images/logo.png" alt="Ruhi Farms Logo" width={800} height={300} className="object-contain max-h-16 w-auto group-hover:opacity-80 transition-opacity" priority quality={100} unoptimized />
+              <Image src="/images/logo.png" alt="Ruhi Farms Logo" width={800} height={300} className="object-contain max-h-10 sm:max-h-16 w-auto group-hover:opacity-80 transition-opacity" priority quality={100} unoptimized />
             </Link>
           </div>
           
